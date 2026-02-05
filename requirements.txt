@@ -1,0 +1,12 @@
+numpy
+scipy
+matplotlib
+seaborn
+pillow
+scikit-learn
+python-multipart
+torch
+torchvision
+fastapi
+uvicorn
+google-genai
